@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Dr. Bill Kolomyjec — Elements</title>
-  <meta name="description" content="Five generative animations by Dr. Bill Kolomyjec exploring the classical elements. Sky, air, water, earth, and fire as living code." />
+  <meta name="description" content="DR. BILL KOLOMYJEC ESSENTIAL ELEMENTS.  Five Generative Works on the Classical Elements. AETHER · FIRE · AIR · WATER · EARTH" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -551,15 +551,16 @@
   <main id="top">
     <section class="hero wrap">
       <p class="hero-kicker">Elements · 2026</p>
-      <h1>Five living<br>elements.</h1>
+      <h1>Essential Elements</h1>
       <div class="hero-intro">
         <img class="hero-portrait" src="media/dr-bill.jpg" alt="Dr. Bill Kolomyjec" />
         <p>
-          Sky Above Clouds (space, ethereal), Tumbleweeds (air — gusting wind moving dead plants), Bull Kelp Dive (water), Spelunker (earth — cave walking into the earth), and yuleFire (fire) complete Dr. Bill Kolomyjec’s internal pentagram of the classical elements. Five autonomous generative systems. Click any work to read the full text and open the live piece.
+          Dr. Bill Kolomyjec has made art with code for more than fifty years. In 1973 he began creating plotter drawings with punch cards and mainframes; by 1975 he was one of the first people in the world to earn an MFA by exhibiting computer art. He has lived through, and helped shape, every chapter since: the Computer Graphics Research Group at Ohio State, the technical frontiers of Pixar, and today’s generative systems.<br>
+          Essential Elements turns that practice to the oldest system of all, the classical elements. Five works, five worlds, presented as the ancients ordered them, from the heavens down: an endless flight above the clouds (Aether), a wood fire that is simulated rather than filmed (Fire), a desert road where the wind is seen only in what it moves (Air), a kelp forest regrown every frame (Water), and a limestone cave built as you walk through it (Earth).<br>Nothing here is a recording. Every cloud, flame, gust, blade of kelp and stalactite is generated as it is seen, from a numerical seed, so each work can run in a gallery indefinitely and no two moments are the same. Each can be shown on its own in gallery mode or explored in interactive mode, on any screen, landscape or portrait. The suite was made in collaboration with Claude, by Anthropic. The artist conceived, drafted, directed and tuned every work; the collaboration carried the code from first draft to finished piece. A fifty-year conversation between an artist and his machines takes its next turn.
         </p>
       </div>
       <div class="meta-row">
-        <span>5 generative animations</span>
+        <span>Five Generative Works on the Classical Elements</span>
         <span>Live code on GitHub Pages</span>
         <span>The elemental cycle in code</span>
       </div>
@@ -602,109 +603,84 @@
     const WORKS = [
       {
         id: "sky-above-clouds",
-        title: "skyAboveClouds",
-        element: "Space",
-        tagline: "Ethereal heavens after Georgia O’Keeffe — an infinite algorithmic horizon",
+        title: "Aether — Sky Above Clouds",
+        element: "Aether",
+        tagline: "An Endless Flight Through the Cycle of a Day",
         year: "2026",
         preview: "media/sky-above-clouds.gif",
         liveUrl: "https://kolomyjec.github.io/SkyAboveClouds/",
-        description: `The Concept
-
-Georgia O’Keeffe’s Sky Above Clouds series captured the sublime, overwhelming vastness of the heavens—a perspective shifting from the observer on the ground to the explorer among the clouds. In SkyAboveCloudsAI, I sought to translate that painterly obsession into the medium of procedural code.
-
-Where O’Keeffe used oil on canvas to immortalize a singular, infinite expansion, this project utilizes algorithms to render that expansion perpetual. It is a dialogue between the organic, ephemeral nature of weather and the rigid, mathematical nature of computation.
-
-The Algorithmic Brush
-
-This work is not a pre-rendered video, but a living system. Every cloud, star, and shift in atmospheric light is generated in real-time. The "brushstrokes" are variable functions:
-
-Procedural Clouds: Mimicking the organic drift of high-altitude formations, each cloud is born, traverses the digital viewport, and dissolves, only to be recreated.
-
-Temporal Cycles: The color palette is calculated through a continuous function, transitioning through the deep blues of night, the vibrant golds of sunrise, and the harsh clarity of noon, mirroring the Earth’s rotation.
-
-The Infinite Horizon: The project is designed to be an infinite loop, an algorithmic echo of the never-ending horizon that defined O'Keeffe's later works.
-
-The Experience
-
-SkyAboveCloudsAI is intended as a meditative installation. By stripping away the foreground and focusing entirely on the interplay of light and atmosphere, the viewer is invited to contemplate the same sense of distance and serenity found in the original works.
-
-The integration of the "retro" element and star fields acknowledges the digital nature of the piece—reminding us that while we look up to see the natural sky, we are increasingly viewing the world through the "window" of the screen. This project asks: can the binary and the procedural truly capture the essence of the sublime?
-
-It is an attempt to find the quiet, painterly soul within the code.`
-      },
-      {
-        id: "tumbleweeds",
-        title: "Tumbleweeds",
-        element: "Air",
-        tagline: "Gusting wind moving dead plants across a living desert road",
-        year: "2026",
-        preview: "media/tumbleweeds.gif",
-        liveUrl: "https://kolomyjec.github.io/tumbleweeds/",
-        description: `An empty desert road, a wind that never stops changing its mind, and a scatter of dead brush that has nowhere to be.
-
-The ground itself isn't a flat plane — it's built from layered noise, so the sand carries real bedforms: broad dune-scale swells and finer wind ripples that warp and stretch as they cross the shoulder of the road, exactly the way sand actually organizes itself under a prevailing wind. Each tumbleweed is a loose fractal tangle of twigs rather than a sculpted ball, casting a soft, porous shadow that reads as brush and not as a solid object.
-
-Nothing here follows a script. A wind system with its own speed, target, and sway drives real physics on every weed — gravity, bounce, drag — so each one tumbles, catches, stalls, and gets thrown forward again at its own moment, kicking up dust as it goes. Watch long enough and the wind itself visibly shifts its mood: calm stretches, sudden gusts, brief cross-currents that scatter the weeds sideways off the road's line.
-
-It's less a scene than a small weather system: give it wind and gravity and let the road do the rest. A print/capture tool is built in for saving a still frame at a chosen resolution, in case one particular moment of drift is worth keeping.
-
-Built with Three.js, running entirely in the browser — no build step, no external dependencies beyond the bundled three.min.js and OrbitControls.js.
-
-Viewing: Drag to orbit, scroll to zoom, Space or P to pause, Ctrl+I for info, Ctrl+P to print/save a frame.`
-      },
-      {
-        id: "bull-kelp-dive",
-        title: "Bull Kelp Dive",
-        element: "Water",
-        tagline: "A helical descent through a living bull kelp forest",
-        year: "2026",
-        preview: "media/bull-kelp-dive.gif",
-        liveUrl: "https://kolomyjec.github.io/bullKelpDive/",
-        description: `Bull Kelp Dive immerses the viewer in a generative underwater forest of towering bull kelp. An automated helical ROV path navigates the swaying stalks while light filters through the canopy in shifting greens and golds.
-
-The piece presents a living aquatic system: the kelp moves with the current, light caustics play across the water column, and the camera follows a continuous helical pattern that reveals the scale and density of the forest from within.
-
-Interactive controls and telemetry (position, LookAt target) allow deeper exploration. Press Cmd/Ctrl + I to toggle the info panel.
-
-[Placeholder description — full artist text forthcoming. Preview GIF to be added.]`
-      },
-      {
-        id: "spelunker",
-        title: "Spelunker",
-        element: "Earth",
-        tagline: "Walking into the earth through a procedural cave",
-        year: "2026",
-        preview: "media/spelunker.gif",
-        liveUrl: "https://lukefivehundred.github.io/Spelunker",
-        description: `Spelunker is an interactive generative descent into the earth. Walk through a procedural cave system, illuminating the path with a headlamp as the rock forms around you.
-
-Each visit generates a new subterranean landscape — a living exploration of earth’s hidden architecture. Keyboard controls allow movement, speed adjustment, headlamp toggle, look-around, and regeneration of the cave.
-
-The piece was developed with procedural cave generation and generative art design. Press Space to pause, R to generate a new cave, L for headlamp, and Ctrl/Cmd + I for the info dialog.
-
-[Placeholder description — full artist text forthcoming. Preview GIF to be added.]`
+        description: `Sky Above Clouds is the Aether work in Essential Elements. To the ancients, aether was the fifth element: the pure, bright upper air beyond the weather, the stuff of the heavens. The work goes looking for it where most of us now meet it, through the window of an airliner, above the clouds.<br>
+Its starting point is Georgia O’Keeffe’s Sky Above Clouds IV, an oil on canvas eight feet high and twenty-four feet wide that hangs above a grand staircase at the Art Institute of Chicago. O’Keeffe painted it in the summer of 1965, at 77, in her garage at Ghost Ranch; it is the largest painting she ever made. It came out of the views from airplane windows on her journeys around the world, and it returns to a motif she had found on an earlier flight, a sky dotted with “little oval white clouds, all more or less alike,” stretching away to a level horizon.<br>
+The work keeps O’Keeffe’s view and sets it moving. Her clouds become hundreds of soft forms drifting past the window, each lit from above and shaded beneath, the nearest full and close, the farthest foreshortened into slivers that pack down onto a crisp horizon beneath a pale band of sky. Then it adds what a painting cannot: time. O’Keeffe made the flight from New York to the Southwest; here the flight never arrives. A full day passes every seven and a half minutes. The noon field is white and blue; sunset sets it alight in orange and violet; at night the clouds go dark under a Milky Way, with the odd meteor and a satellite crossing steadily overhead, a reminder that our sky is now also a place of machines; dawn warms the cloud tops again. Now and then the plane passes through a cloud, and the window briefly fills with mist.<br>
+Everything is generated as it is seen, from a numerical seed: the cloud field, the stars, the order of events. The day’s colours come from a continuous function, not from a recording, and the flight never loops. Shown in gallery mode, the work is meant as a meditative installation, flying on indefinitely. In interactive mode a visitor can move through the hours, change the air speed, or send a meteor across the sky.
+<br>Sources: <a href="https://api.artic.edu/api/v1/artworks/100858" target="_blank" rel="noopener">Sky above Clouds IV, Art Institute of Chicago</a> (painted summer 1965, at 77, in Abiquiu; views from airplane windows) · <a href="https://access-ok.okeeffemuseum.org/object/9458/" target="_blank" rel="noopener">Sky Above Clouds IV, Georgia O’Keeffe Museum, Access O’Keeffe</a> (96 × 288 inches; Art Institute of Chicago) · <a href="https://www.nga.gov/research/publications/online-editions/american-paintings-1900-1945-sky-flat-white-cloud-1962" target="_blank" rel="noopener">Sky with Flat White Cloud, National Gallery of Art</a> (“little oval white clouds”; Sky Above Clouds IV as the series’ final, monumental painting) · <a href="https://hyperallergic.com/548956/how-john-deere-and-eero-saarinen-inspired-georgia-okeeffes-largest-painting/" target="_blank" rel="noopener">How John Deere and Eero Saarinen Inspired Georgia O’Keeffe’s Largest Painting, Hyperallergic</a> (largest of her career; painted in the Ghost Ranch garage; hangs above a grand staircase) · <a href="https://en.wikipedia.org/wiki/Sky_Above_Clouds" target="_blank" rel="noopener">Sky Above Clouds, Wikipedia</a> (series inspired by air travel)`
       },
       {
         id: "yule-fire",
-        title: "yuleFire",
+        title: "Fire — Yule Fire",
         element: "Fire",
-        tagline: "A generative wood fire — fluid-simulated flame that completes the set",
+        tagline: "A Hearth That Is Computed, Never Filmed",
         year: "2026",
         preview: "media/yule-fire.gif",
-        liveUrl: "https://lukefivehundred.github.io/yuleFire/",
-        description: `yuleFire is a generative wood fire rendered with fluid simulation. Embers rise, flames dance and roar in response to interaction.
-
-Stoke the fire, introduce a breeze across the opening, toggle sound, hearth sprites, and intensity from embers to roaring. The piece responds in real time, creating a living flame that completes Dr. Bill’s internal pentagram of the elements.
-
-Made in collaboration with Claude by Anthropic. Drag to look around, scroll to lean in, ⌘I to show or hide the control panel.
-
-[Placeholder description — full artist text forthcoming. Preview GIF to be added.]`
-      }
+        liveUrl: "https://kolomyjec.github.io/yuleFire/",
+        description: `Yule Fire is the Fire work in Essential Elements. It takes on the most familiar moving image of the season, the fireplace on the television, and asks what changes when that fire is no longer a loop of footage but a process.<br>
+The flames are not drawn; they are simulated. Three vertical sheets of virtual air, one behind the logs, one through them and one in front, each run a fluid simulation on the graphics processor. Heat is injected along the wood and rises by buoyancy, swirls and tears, and cools from white through yellow and orange to a dull red before it disappears. The logs respond in turn. Each chars from its underside upward in the irregular checking of burnt wood, and its cracks glow and dim with the heat beneath them.<br>
+The work is organized as a burn cycle, twenty-four minutes by default. A fresh log and kindling are tossed onto the grate and catch. The kindling is consumed. Midway, the top log burns through, sags and drops into the gap between the others. The fire declines to low flames over embers, and then the next log is laid on. Smoke rises into the throat of the chimney, heat shimmers above the flames, and the pale firebrick lining the firebox carries a plume of soot. Visitors who return later find the fire at a different point in its life.
+The title points to the Yule log, a tradition whose origin is unclear but which has long been tied to the midwinter festival of the Germanic and Norse world. The work honors it in two ways. An optional setting adds tongues of colored flame, recalling the chemically treated cones and logs thrown on holiday fires: copper burns green, strontium red, potassium violet. And two small flame spirits sometimes leave the fire to dance across the hearth before slipping back into the coals.<br>
+The sound is generated as well: crackles, pops and the low breath of the draft, all synthesized in the browser. In gallery mode the fire tends itself indefinitely. In interactive mode a visitor can stoke it, send a breeze across the opening, or lean closer.
+<br>Sources: <a href="https://en.wikipedia.org/wiki/Yule_log" target="_blank" rel="noopener">Yule log, Wikipedia</a> · <a href="https://www.livescience.com/what-is-yule-log" target="_blank" rel="noopener">Yule log, Live Science</a> · <a href="https://en.wikipedia.com/wiki/Flame_test" target="_blank" rel="noopener">Flame test, Wikipedia</a> · <a href="https://chemed.chem.purdue.edu/genchem/demosheets/6.2.html" target="_blank" rel="noopener">Flame Colors, Purdue</a>`
+      },
+ {
+        id: "tumbleweeds",
+        title: "Air — Tumbleweeds",
+        element: "Air",
+        tagline: "Seeing the Wind on a Desolate Desert Road",
+        year: "2026",
+        preview: "media/tumbleweeds.gif",
+        liveUrl: "https://kolomyjec.github.io/tumbleweeds/",
+        description: `Tumbleweeds is the Air work in Essential Elements. Air is the element that cannot be pictured directly, so the work does not try. Its subject is wind, and wind is shown only through what it moves: tumbleweeds, wires, sand and cloud. The scene is a desolate stretch of desert road, and the tumbleweeds are its main characters.<br>
+The tumbleweed of the American West is a newcomer. Russian thistle (Salsola tragus) is native to the dry lands of Eurasia and first appeared in North America in the 1870s, in South Dakota, its seeds hidden in imported flaxseed. It spread across the newly ploughed plains with remarkable speed. When the plant matures in autumn it breaks cleanly from its root, and the wind rolls it away, scattering seed as it goes. An invader became an emblem of the open West.<br>
+In the work, each tumbleweed is a three-dimensional branching fractal: stems divide and divide again into a tangled sphere. Sizes range roughly tenfold, and the wind treats them differently, so the small ones skitter ahead while the large ones lumber and bounce. The wind itself is a field of gusts and cross-currents that builds, peaks and lulls. Everything in the scene answers to it. Sand lifts only above a threshold of wind speed, streaming across the road in thin, snaking ribbons while single grains hop along the surface. Dust banks roll through, low clouds drift from right to left, and over time the desert spills onto the road in long, uneven drifts.<br>
+The telephone line is the work’s second clock. Its weathered poles carry two wires, one on a porcelain spool and one on a glass beehive insulator on an iron hook, the kind of hardware that strung telegraph and telephone lines across the country from the nineteenth century on and has since largely disappeared from roadsides. Each wire hangs in its own sag and swings like a slow pendulum in the gusts, a quieter measure of the same wind.<br>
+The desert, the tumbleweeds and the wind all grow from a numerical seed, so a given seed always returns the same place, yet the weather over it never repeats. In gallery mode the wind blows on its own indefinitely. In interactive mode a visitor can strengthen or calm it, send a gust down the road, and look around.
+<br>Sources: <a href="https://www.nhm.ac.uk/discover/tumbleweeds-fastest-plant-invasion-in-usa-history.html" target="_blank" rel="noopener">Tumbleweeds: the fastest plant invasion in the USA’s history, Natural History Museum</a> (native range, 1870s South Dakota arrival in flaxseed, breaking from the root) · <a href="https://columbia.edu/itc/cerc/danoff-burg/invasion_bio/inv_spp_summ/Salsola_tragus.htm" target="_blank" rel="noopener">Salsola tragus, Introduced Species Summary Project, Columbia University</a> (seed dispersal by tumbling) · <a href="https://nia.org/general/collect.htm" target="_blank" rel="noopener">Collecting insulators, National Insulator Association</a> (glass pin-type insulators for telegraph and telephone lines) · <a href="https://www.britishtelephones.com/overhead/insulatorhist.htm" target="_blank" rel="noopener">History and Development of Insulators, M. I. Pope</a> (roadside pole lines largely replaced by underground cable)`
+      },
+      {
+        id: "bull-kelp-dive",
+        title: "Water — Bull Kelp Dive",
+        element: "Water",
+        tagline: "A Helical Descent Through a Forest Grown Every Frame",
+        year: "2026",
+        preview: "media/bull-kelp-dive.gif",
+        liveUrl: "https://kolomyjec.github.io/bullKelpDive/",
+        description: `Bull Kelp Dive is the Water work in Essential Elements, a suite of five real-time generative pieces on the classical elements. Its subject is bull kelp (Nereocystis luetkeana), the canopy-forming seaweed of the northeast Pacific. A single plant can reach about 36 metres. It anchors to rock with a holdfast, rises on one hollow stipe, and ends in a gas-filled float from which its blades stream. It is an annual: each forest grows from the seafloor to the surface in a single season, at rates documented at around 25 centimetres a day.<br>
+That speed, and that impermanence, are the work’s starting point. Here the forest is regrown not each season but every frame. Each of the 120 plants is drawn as a path through a mathematical field of flowing water. Its stalk climbs segment by segment, bent by the current at each step, then held firm near the holdfast and pulled sideways near the surface, where mature plants lay their blades into a floating canopy. Color carries the physics of light in water. Stalks begin in a muted, blue-filtered tone at depth and warm toward gold as they near the sun.<br>
+The viewer’s position is that of a remotely operated vehicle, the kind of robotic camera marine scientists use to survey kelp beds. It follows a helical pattern, orbiting the center of the forest while slowly rising toward the canopy and diving back toward the boulders, urchins and sea stars of the floor. The path is automated and indifferent, a survey rather than a story, and the composition emerges from where the machine happens to be.<br>
+Each forest grows from a numerical seed, so the same seed always grows the same forest, while a new seed grows a forest never seen before. The motion of water, fish and drifting particles never settles into a loop. Shown in gallery mode, the work runs autonomously and indefinitely. In interactive mode, visitors can turn the camera and move closer before the ROV gently resumes its course.<br>
+Bull Kelp Dive sits between documentation and invention. It borrows the instruments of marine survey and the biology of a real organism to build a place that exists only while it is being computed.
+<br>Sources: <a href="https://www.jungledragon.com/specie/13554/nereocystis-luetkeana.html" target="_blank" rel="noopener">Nereocystis luetkeana</a> (size, holdfast, float, annual habit) · <a href="https://hmr.biomedcentral.com/counter/pdf/10.1007/BF01609538.pdf" target="_blank" rel="noopener">Duncan 1973, In situ studies of growth and pigmentation of Nereocystis luetkeana</a> (average 25 cm/day elongation) · <a href="https://facetsjournal.com/doi/10.1139/facets-2023-0237" target="_blank" rel="noopener">Pontier et al. 2024, FACETS</a> (annual canopy kelp of the northeast Pacific)`
+      },
+      {
+        id: "spelunker",
+        title: "Earth — Spelunk",
+        element: "Earth",
+        tagline: "An Endless Walk Through a Cave Made as You Go",
+        year: "2026",
+        preview: "media/spelunker.gif",
+        liveUrl: "https://kolomyjec.github.io/Spelunker/",
+        description: `Spelunk is the Earth work in Essential Elements. Where the other elements move around us, earth holds still and keeps a record, and the work treats the cave as two such records laid one over the other: the slow geology of the rock and the brief mark of the people who came to it.<br>
+The first record is the formations. Stalagmites rise roughly a tenth of a millimetre a year, so the global average stalagmite has grown only about a metre in the last 11,000 years. The work does not imitate their chemistry; it borrows their logic. Each stalactite, stalagmite and column is a simple core coated with runnels of mineral that start where the water arrives, thicken as they creep downhill and end in a bead, like wax on a candle. The stone is satin calcite, glossy only where it is still wet.<br>
+The second record is the art, and it is the reason for the walk. Petroglyphs are pecked into rock with a hammerstone, often through a dark weathered skin to the lighter stone beneath; pictographs are painted with ground mineral pigment, sometimes blown around a hand held to the wall. Both appear here, in friezes kept within reach of someone standing on the floor, below the cable later visitors strung. That limit is borrowed from how archaeologists read real sites: one of the first questions they ask is whether a person could have reached the wall from the ground.<br>
+The viewer is not a camera but a person. The explorer walks with a step rhythm, looks out over the water, slows as a frieze comes up and stands before it for ten or twenty seconds, scanning from end to end. The lights are rustic: bare bulbs on brackets and poles, about one in fifty burnt out. The cave itself is a pure function of position and seed, so any stretch can be rebuilt exactly, yet none is ever shown twice.
+<br>Sources: <a href="https://eos.org/editors-vox/stalagmite-layers-reveal-hidden-climate-stories" target="_blank" rel="noopener">Stalagmite layers reveal hidden climate stories, Eos</a> (growth rate, 1 m in 11,000 years) · <a href="https://nps.gov/articles/000/learn-look-petroglyphs-pictographs.htm" target="_blank" rel="noopener">Learn to Look at Petroglyphs and Pictographs, NPS</a> (techniques; whether images could be reached from the ground) · <a href="https://www.nps.gov/petr/learn/historyculture/what.htm" target="_blank" rel="noopener">What are Petroglyphs, NPS Petroglyph National Monument</a> (pecking with hammerstone and chisel) · <a href="https://swvirtualmuseum.nau.edu/wp/index.php/national-parks/walnut-canyon-nm/walnut-canyon-rock-images/what-are-rock-images/" target="_blank" rel="noopener">What Are Rock Images?, Northern Arizona University</a> (pecking through desert varnish)`
+      },
+     
     ];
 
     const grid = document.getElementById("works");
     const overlay = document.getElementById("overlay");
     const liveLink = document.getElementById("liveLink");
+    
 
     const excerpt = (text) => text
       .replace(/^\s*#{1,6}\s+/gm, "")
@@ -749,7 +725,7 @@ Made in collaboration with Claude by Anthropic. Drag to look around, scroll to l
       document.getElementById("sheetIndex").textContent = `${n}  ·  ${work.element}  ·  ${work.year}`;
       document.getElementById("sheetTitle").textContent = work.title;
       document.getElementById("sheetTag").textContent = work.tagline;
-      document.getElementById("sheetDesc").textContent = work.description;
+      document.getElementById("sheetDesc").innerHTML = work.description;
       document.getElementById("sheetMedia").innerHTML = mediaTag(work.preview, work.title, false);
       liveLink.href = work.liveUrl;
       overlay.classList.add("open");
